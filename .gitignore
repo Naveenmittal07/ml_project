@@ -225,3 +225,10 @@ __marimo__/
 =======
 .streamlit/secrets.toml
 >>>>>>> 032ecf8f182281c39af9b769e3841061bc747d28
+
+
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
